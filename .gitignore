@@ -1,0 +1,13 @@
+# Obsidian local workspace & cache
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+.trash/
+
+# Local screenshots (identitas anggota sudah diekstrak ke 05-Tim/*.md)
+screencapture-*.png
+
+# OS files
+.DS_Store
+Thumbs.db
