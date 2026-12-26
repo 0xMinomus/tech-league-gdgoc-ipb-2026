@@ -4,7 +4,7 @@ category: brainstorming
 tags:
   - brainstorming
   - ide-log
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Log Kandidat Ide — Tim 0xAlPha
@@ -13,7 +13,7 @@ Daftar kandidat ide hasil brainstorming tim. Buat catatan baru menggunakan [[01-
 
 | No | Nama Ide | Catatan | Target Pelanggan Utama | Platform | Lolos 4 Kriteria Agentic AI? | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| — | *(belum ada kandidat tercatat)* | — | — | — | — | — |
+| 1 | Agen Kesepakatan untuk Desainer Freelance *(nama kerja)* | [[03-Ide-Agen-Freelancer-Desain]] | Desainer grafis freelance yang bekerja sendiri | Web *(usulan)* | Ya, di atas kertas; belum dibuktikan | Draf, menunggu diskusi tim |
 
 ## Keputusan Final Pemilihan Ide
 
